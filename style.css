@@ -1,0 +1,79 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f6;
+    color: #5c4545;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header {
+    background-color: #a44b4b;
+    color: #5c3030;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+/* Menú */
+nav {
+    background-color: #faa1a1;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #703f4a;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Contenido */
+main {
+    padding: 20px;
+}
+
+section, article, aside {
+    background-color: rgb(220, 207, 207);
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+}
+
+/* Imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Títulos */
+h2 {
+    color: #a65d70;
+}
+
+/* Botones y enlaces */
+a {
+    color: #a65d70;
+}
+
+/* Pie de página */
+footer {
+    background-color: #e8b6b6;
+    color: #5c3030;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Diseño para celulares */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        padding: 10px;
+    }
+}
